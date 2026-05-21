@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>7 Trucos Masa Muscular</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Arial;
+    background:#0a0f14;
+    color:white;
+}
+
+/* NAV */
+nav{
+    display:flex;
+    justify-content:space-between;
+    padding:20px 60px;
+    background:#0f1720;
+    position:sticky;
+    top:0;
+}
+
+.logo{
+    color:#7CFF6B;
+    font-weight:bold;
+}
+
+nav a{
+    color:white;
+    margin:0 10px;
+    text-decoration:none;
+}
+
+/* HERO */
+.hero{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:70px 60px;
+    gap:40px;
+}
+
+.hero h1{
+    font-size:50px;
+}
+
+.hero span{
+    color:#7CFF6B;
+}
+
+.hero p{
+    color:#aaa;
+    margin:15px 0;
+}
+
+.btn{
+    background:#7CFF6B;
+    border:none;
+    padding:14px 20px;
+    font-weight:bold;
+    cursor:pointer;
+    border-radius:10px;
+    transition:0.3s;
+}
+
+.btn:hover{
+    transform:scale(1.05);
+}
+
+/* IMAGE CARD */
+.card{
+    background:#111827;
+    padding:15px;
+    border-radius:12px;
+}
+
+.card img{
+    width:280px;
+    border-radius:10px;
+}
+
+/* FEATURES */
+.features{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
+    padding:60px;
+}
+
+.box{
+    background:#0f1720;
+    padding:20px;
+    border-radius:12px;
+    transition:0.3s;
+}
+
+.box:hover{
+    transform:translateY(-5px);
+}
+
+/* TESTIMONIOS */
+.testimonios{
+    padding:60px;
+    text-align:center;
+}
+
+.test{
+    background:#111827;
+    margin:10px;
+    padding:15px;
+    border-radius:10px;
+}
+
+/* TIMER */
+.timer{
+    background:#7CFF6B;
+    color:black;
+    text-align:center;
+    padding:20px;
+    font-weight:bold;
+}
+
+/* FOOTER */
+footer{
+    text-align:center;
+    padding:20px;
+    background:#0f1720;
+    color:#777;
+}
+
+@media(max-width:900px){
+    .hero{
+        flex-direction:column;
+        text-align:center;
+    }
+    .features{
+        grid-template-columns:1fr;
+    }
+}
+</style>
+
+</head>
+
+<body>
+
+<nav>
+    <div class="logo">💪 MUSCLE UP</div>
+    <div>
+        <a href="#">Inicio</a>
+        <a href="#">Guía</a>
+        <a href="#">Opiniones</a>
+    </div>
+</nav>
+
+<!-- TIMER -->
+<div class="timer">
+🔥 OFERTA LIMITADA: solo hoy la guía por $1 USD
+</div>
+
+<section class="hero">
+
+    <div>
+        <h1>7 TRUCOS PARA GANAR MASA <span>MUSCULAR</span></h1>
+        <p>Entrena, come y descansa correctamente para cambiar tu cuerpo rápido.</p>
+
+        <button class="btn" onclick="comprar()">
+            QUIERO LA GUÍA POR $1
+        </button>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1599058917765-a780eda07a3e">
+    </div>
+
+</section>
+
+<section class="features">
+
+    <div class="box">🔥 Nutrición correcta</div>
+    <div class="box">🏋️ Entrenamiento efectivo</div>
+    <div class="box">😴 Descanso clave</div>
+
+</section>
+
+<!-- TESTIMONIOS -->
+<div class="testimonios">
+    <h2>⭐ Opiniones</h2>
+
+    <div class="test">“En 3 semanas ya vi cambios reales 💪” - Andrés</div>
+    <div class="test">“Muy buena guía, fácil de seguir” - Carlos</div>
+    <div class="test">“Ahora entreno mejor y más fuerte” - Juan</div>
+</div>
+
+<footer>
+© 2026 Muscle Up - Todos los derechos reservados
+</footer>
+
+<script>
+function comprar(){
+    alert("🔥 Simulación de compra: aquí iría Stripe o PayPal");
+}
+</script>
+
+</body>
+</html>
